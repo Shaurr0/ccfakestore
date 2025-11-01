@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 36 29% 92%;
+    --foreground: 20 25% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 25% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 25% 20%;
+
+    --primary: 14 43% 70%;
+    --primary-foreground: 20 25% 20%;
+
+    --secondary: 175 29% 79%;
+    --secondary-foreground: 20 25% 20%;
+
+    --muted: 36 29% 88%;
+    --muted-foreground: 20 15% 50%;
+
+    --accent: 14 86% 88%;
+    --accent-foreground: 20 25% 20%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 36 20% 85%;
+    --input: 36 20% 85%;
+    --ring: 14 43% 70%;
+
+    --radius: 0.75rem;
+
+    --shadow-sm: 0 1px 2px 0 hsl(20 25% 20% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(20 25% 20% / 0.08);
+    --shadow-lg: 0 10px 15px -3px hsl(20 25% 20% / 0.1);
+    --shadow-accent: 0 4px 12px hsl(14 43% 70% / 0.3);
+
+    --gradient-hero: linear-gradient(135deg, hsl(14 43% 70%) 0%, hsl(14 43% 80%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(14 86% 88%) 0%, hsl(175 29% 79%) 100%);
+  }
+
+  .dark {
+    --background: 20 20% 12%;
+    --foreground: 36 29% 92%;
+
+    --card: 20 15% 16%;
+    --card-foreground: 36 29% 92%;
+
+    --popover: 20 15% 16%;
+    --popover-foreground: 36 29% 92%;
+
+    --primary: 14 43% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 175 20% 35%;
+    --secondary-foreground: 36 29% 92%;
+
+    --muted: 20 15% 22%;
+    --muted-foreground: 36 20% 65%;
+
+    --accent: 14 70% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 15% 25%;
+    --input: 20 15% 25%;
+    --ring: 14 43% 65%;
+
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.5);
+    --shadow-accent: 0 4px 12px hsl(14 43% 65% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
